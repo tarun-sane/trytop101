@@ -6,6 +6,8 @@ Verify any open-source contributor on massive GitHub repositories in one clickâ€
 
 ğŸŒ **Live App:** [trytop101.vercel.app](https://trytop101.vercel.app)
 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/90f212b3-2936-4c6c-a8d7-67ac84126767" />
+
 ---
 
 ### Why TryTop101?
