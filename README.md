@@ -21,7 +21,7 @@ GitHub's native **Insights → Contributors** graph caps visual rankings at the 
 ---
 
 ### Feedback & Feature Requests
-Have an idea or spotted a bug? [Open an Issue](https://github.com) and let me know!
+Have an idea or spotted a bug? [Open an Issue](https://github.com/tarun-sane/trytop101/issues) and let me know!
 
 ---
 
